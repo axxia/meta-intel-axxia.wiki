@@ -1,1 +1,1 @@
-Welcome to the meta-intel-axxia wiki!
+See README.md at the top of the repository!
